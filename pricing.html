@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing — PWN-AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">PWN<span>-AI</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="pricing.html" class="active">Pricing</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary nav-cta">Get Started</a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1" style="opacity:0.15;"></div>
+    </div>
+    <div class="container">
+      <div class="badge">Pricing</div>
+      <h1>Simple, Transparent Pricing</h1>
+      <p>Start for free. Scale as you grow. No hidden fees, no surprises — just powerful AI at the tier that fits you.</p>
+    </div>
+  </section>
+
+  <!-- ===== PRICING CARDS ===== -->
+  <section class="section" style="padding-top:40px;">
+    <div class="container">
+
+      <!-- Toggle -->
+      <div style="display:flex;justify-content:center;align-items:center;gap:16px;margin-bottom:52px;">
+        <span style="font-size:0.9rem;color:var(--text-muted);">Monthly</span>
+        <div class="toggle-wrap" style="position:relative;width:48px;height:26px;background:var(--accent);border-radius:999px;cursor:pointer;" id="billingToggle">
+          <div id="toggleKnob" style="position:absolute;top:3px;left:3px;width:20px;height:20px;background:#fff;border-radius:50%;transition:0.3s;"></div>
+        </div>
+        <span style="font-size:0.9rem;color:var(--text-muted);">Annual <span style="color:var(--accent-light);font-size:0.8rem;font-weight:600;">Save 20%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Free -->
+        <div class="pricing-card">
+          <div class="pricing-plan">Starter</div>
+          <div class="pricing-price"><sup>$</sup>0<span class="period">/mo</span></div>
+          <div class="pricing-desc">Perfect for individuals exploring AI capabilities.</div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> 50 AI requests/day</li>
+            <li><span class="check">✓</span> Basic reasoning model</li>
+            <li><span class="check">✓</span> 3 integrations</li>
+            <li><span class="check">✓</span> Community support</li>
+            <li><span class="cross">✕</span> <span style="opacity:.35">Custom agents</span></li>
+            <li><span class="cross">✕</span> <span style="opacity:.35">Advanced analytics</span></li>
+            <li><span class="cross">✕</span> <span style="opacity:.35">Priority support</span></li>
+          </ul>
+          <a href="contact.html" class="btn btn-outline">Get Started Free</a>
+        </div>
+
+        <!-- Pro (Popular) -->
+        <div class="pricing-card popular">
+          <div class="popular-badge">Most Popular</div>
+          <div class="pricing-plan">Pro</div>
+          <div class="pricing-price"><sup>$</sup>49<span class="period">/mo</span></div>
+          <div class="pricing-desc">For professionals and growing teams that need more power.</div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Unlimited AI requests</li>
+            <li><span class="check">✓</span> Advanced reasoning model</li>
+            <li><span class="check">✓</span> 50+ integrations</li>
+            <li><span class="check">✓</span> 10 custom agents</li>
+            <li><span class="check">✓</span> Full analytics dashboard</li>
+            <li><span class="check">✓</span> Email &amp; chat support</li>
+            <li><span class="cross">✕</span> <span style="opacity:.35">Dedicated account manager</span></li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary">Start Pro Trial</a>
+        </div>
+
+        <!-- Enterprise -->
+        <div class="pricing-card">
+          <div class="pricing-plan">Enterprise</div>
+          <div class="pricing-price" style="font-size:2rem;">Custom</div>
+          <div class="pricing-desc">For large organizations requiring control, compliance, and scale.</div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Unlimited everything</li>
+            <li><span class="check">✓</span> Private model fine-tuning</li>
+            <li><span class="check">✓</span> SSO &amp; SCIM provisioning</li>
+            <li><span class="check">✓</span> On-premises deployment</li>
+            <li><span class="check">✓</span> SLA guarantees (99.99%)</li>
+            <li><span class="check">✓</span> Dedicated account manager</li>
+            <li><span class="check">✓</span> Custom contracts &amp; DPAs</li>
+          </ul>
+          <a href="contact.html" class="btn btn-outline">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMPARE TABLE ===== -->
+  <section class="section" style="padding-top:20px;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Full Feature Comparison</h2>
+        <p>A detailed look at what's included at each tier.</p>
+      </div>
+      <div style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;font-size:0.9rem;">
+          <thead>
+            <tr style="border-bottom:1px solid var(--border);">
+              <th style="text-align:left;padding:16px;color:var(--text-muted);font-weight:600;">Feature</th>
+              <th style="padding:16px;color:var(--text-muted);font-weight:600;text-align:center;">Starter</th>
+              <th style="padding:16px;color:var(--accent-light);font-weight:700;text-align:center;">Pro</th>
+              <th style="padding:16px;color:var(--text-muted);font-weight:600;text-align:center;">Enterprise</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.04);">
+              <td style="padding:14px 16px;color:var(--text-muted);">Daily AI requests</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-primary);">50</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--accent-light);">Unlimited</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-primary);">Unlimited</td>
+            </tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.04);background:var(--bg-card);">
+              <td style="padding:14px 16px;color:var(--text-muted);">Model tier</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-primary);">Basic</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--accent-light);">Advanced</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-primary);">Advanced + Fine-tuned</td>
+            </tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.04);">
+              <td style="padding:14px 16px;color:var(--text-muted);">Custom agents</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-muted);">&#x2014;</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--accent-light);">10</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-primary);">Unlimited</td>
+            </tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.04);background:var(--bg-card);">
+              <td style="padding:14px 16px;color:var(--text-muted);">Integrations</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-primary);">3</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--accent-light);">50+</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-primary);">200+</td>
+            </tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.04);">
+              <td style="padding:14px 16px;color:var(--text-muted);">SSO / SCIM</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-muted);">&#x2014;</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-muted);">&#x2014;</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--accent-light);">&#x2714;</td>
+            </tr>
+            <tr style="background:var(--bg-card);">
+              <td style="padding:14px 16px;color:var(--text-muted);">SLA Guarantee</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-muted);">&#x2014;</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--text-muted);">99.9%</td>
+              <td style="padding:14px 16px;text-align:center;color:var(--accent-light);">99.99%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" style="padding-top:20px;padding-bottom:60px;">
+    <div class="container" style="max-width:720px;">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;">
+          <h4 style="margin-bottom:8px;">Can I change my plan at any time?</h4>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7;">Yes. You can upgrade, downgrade, or cancel your subscription at any time from your account dashboard. Changes take effect immediately.</p>
+        </div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;">
+          <h4 style="margin-bottom:8px;">Is there a free trial for Pro?</h4>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7;">Absolutely. All Pro and Enterprise plans include a 14-day free trial — no credit card required to start.</p>
+        </div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;">
+          <h4 style="margin-bottom:8px;">How is usage calculated?</h4>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7;">Usage is measured in AI requests. A single request equals one user prompt plus its completion. Agent workflow steps each count as one request.</p>
+        </div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;">
+          <h4 style="margin-bottom:8px;">What payment methods do you accept?</h4>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7;">We accept all major credit cards, ACH wire transfers, and invoicing for annual Enterprise contracts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">PWN<span>-AI</span></a>
+          <p>Next-generation AI platform built for teams that demand performance, security, and scale.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 PWN-AI. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Twitter">&#x1D54F;</a>
+          <a href="#" class="social-link" title="GitHub">&#x2665;</a>
+          <a href="#" class="social-link" title="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

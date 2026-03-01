@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — PWN-AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">PWN<span>-AI</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary nav-cta">Get Started</a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1" style="opacity:0.15;"></div>
+    </div>
+    <div class="container">
+      <div class="badge">Contact Us</div>
+      <h1>Let's Start a Conversation</h1>
+      <p>Whether you have a question, want a demo, or are ready to get started — we'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section" style="padding-top:40px;">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info">
+          <div class="badge">Reach Out</div>
+          <h3>We Respond Fast</h3>
+          <p>Our team typically replies within 2 business hours. For enterprise inquiries, you'll be connected with a dedicated account executive who knows your industry.</p>
+
+          <div class="contact-item">
+            <div class="contact-icon">&#x2709;&#xFE0F;</div>
+            <div class="contact-item-text">
+              <div class="label">Email</div>
+              <div class="value">hello@pwn-ai.io</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">&#x1F4DE;</div>
+            <div class="contact-item-text">
+              <div class="label">Sales</div>
+              <div class="value">sales@pwn-ai.io</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">&#x1F4CD;</div>
+            <div class="contact-item-text">
+              <div class="label">Headquarters</div>
+              <div class="value">San Francisco, CA</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">&#x231A;</div>
+            <div class="contact-item-text">
+              <div class="label">Support Hours</div>
+              <div class="value">Mon–Fri, 9am–6pm PT</div>
+            </div>
+          </div>
+
+          <!-- Quick cards -->
+          <div style="display:flex;flex-direction:column;gap:12px;margin-top:32px;">
+            <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;gap:14px;align-items:flex-start;">
+              <div class="contact-icon">&#x1F4AC;</div>
+              <div>
+                <div style="font-weight:600;font-size:0.9rem;margin-bottom:4px;">Live Chat</div>
+                <div style="color:var(--text-muted);font-size:0.83rem;">Available to Pro &amp; Enterprise customers. Click the chat icon in your dashboard.</div>
+              </div>
+            </div>
+            <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;gap:14px;align-items:flex-start;">
+              <div class="contact-icon">&#x1F4DA;</div>
+              <div>
+                <div style="font-weight:600;font-size:0.9rem;margin-bottom:4px;">Documentation</div>
+                <div style="color:var(--text-muted);font-size:0.83rem;">Browse our <a href="#" style="color:var(--accent-light);">developer docs</a> for API references, quickstarts, and guides.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div>
+          <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:40px;">
+            <h3 style="font-size:1.3rem;font-weight:700;margin-bottom:8px;">Send a Message</h3>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:28px;">Fill out the form and a team member will get back to you shortly.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name *</label>
+                  <input type="text" id="firstName" name="firstName" placeholder="Alex" required />
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name *</label>
+                  <input type="text" id="lastName" name="lastName" placeholder="Kim" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Work Email *</label>
+                <input type="email" id="email" name="email" placeholder="alex@company.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" placeholder="Acme Inc." />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <select id="subject" name="subject" required>
+                  <option value="" disabled selected>Select a topic...</option>
+                  <option value="demo">Request a Demo</option>
+                  <option value="pricing">Pricing Question</option>
+                  <option value="enterprise">Enterprise Inquiry</option>
+                  <option value="support">Technical Support</option>
+                  <option value="partnership">Partnership</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" placeholder="Tell us how we can help you..." required></textarea>
+              </div>
+
+              <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;margin-bottom:24px;">
+                <input type="checkbox" id="newsletter" name="newsletter" style="margin-top:3px;accent-color:var(--accent);width:16px;height:16px;flex-shrink:0;" />
+                <label for="newsletter" style="font-size:0.83rem;color:var(--text-muted);cursor:pointer;">Keep me updated on PWN-AI news, new features, and product announcements.</label>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                Send Message &#x2192;
+              </button>
+
+              <!-- Success state (hidden by default) -->
+              <div id="formSuccess" style="display:none;margin-top:20px;background:rgba(74,222,128,0.1);border:1px solid rgba(74,222,128,0.3);border-radius:12px;padding:20px;text-align:center;">
+                <div style="font-size:1.5rem;margin-bottom:8px;">&#x2705;</div>
+                <div style="font-weight:600;margin-bottom:4px;">Message Sent!</div>
+                <div style="color:var(--text-muted);font-size:0.88rem;">Thanks for reaching out. We'll be in touch within 2 business hours.</div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OFFICES ===== -->
+  <section class="section" style="padding-top:20px;padding-bottom:80px;">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Offices</div>
+        <h2>Where We Work</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card" style="text-align:center;">
+          <div class="icon" style="text-align:center;">&#x1F1FA;&#x1F1F8;</div>
+          <h3>San Francisco</h3>
+          <p style="font-size:0.83rem;">HQ — Pacific timezone<br>1 Market Street, Suite 300<br>San Francisco, CA 94105</p>
+        </div>
+        <div class="value-card" style="text-align:center;">
+          <div class="icon" style="text-align:center;">&#x1F1EC;&#x1F1E7;</div>
+          <h3>London</h3>
+          <p style="font-size:0.83rem;">EMEA Office<br>22 Bishopsgate<br>London, EC2N 4BQ</p>
+        </div>
+        <div class="value-card" style="text-align:center;">
+          <div class="icon" style="text-align:center;">&#x1F1EF;&#x1F1F5;</div>
+          <h3>Tokyo</h3>
+          <p style="font-size:0.83rem;">APAC Office<br>1-1 Chiyoda<br>Tokyo, 100-0001</p>
+        </div>
+        <div class="value-card" style="text-align:center;">
+          <div class="icon" style="text-align:center;">&#x1F310;</div>
+          <h3>Remote-First</h3>
+          <p style="font-size:0.83rem;">50% of our team works fully remote across 20+ countries. Talent over location.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">PWN<span>-AI</span></a>
+          <p>Next-generation AI platform built for teams that demand performance, security, and scale.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 PWN-AI. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Twitter">&#x1D54F;</a>
+          <a href="#" class="social-link" title="GitHub">&#x2665;</a>
+          <a href="#" class="social-link" title="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
